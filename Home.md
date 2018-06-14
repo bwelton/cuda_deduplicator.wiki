@@ -5,7 +5,7 @@ This is the road map of what needs to be completed before this project is ready 
 
 **Dyninst Issues**
 
-* Functionality of Dyninst on Power architectures [arch=p8, info: #1, high priority]
+* Functionality of Dyninst on Power architectures [arch=p8, info: [#1](/bwelton/cuda_deduplicator/issues/1), high priority]
 * Issue with entry/exit instrumentation in rewriter mode [arch=x86, info: #2, high priority]
 * Port changes to made to stackwalk out of instrumentation frames over to power architectures [arch=p8, info: #4, high priority]
 
