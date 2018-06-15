@@ -29,7 +29,7 @@ This is the road map of what needs to be completed before this project is ready 
 * Add a rewriter mode [arch=all]. 
 
 **Analysis**
-* Fix deduplication analysis [arch=all, high priority]
+* Fix deduplication analysis [arch=all, medium priority]
 * cPython bindings for Symtab to get line/function information [arch=all, info: #13]
 
 
